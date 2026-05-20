@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.log
+logs/
+tmp/
+temp/
+.pgdata/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+uvicorn.err.log
+uvicorn.out.log
+.git
